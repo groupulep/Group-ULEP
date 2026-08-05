@@ -57,18 +57,22 @@ export default function Navbar({ onJoinClick }: NavbarProps) {
           >
             GroupULEP
           </button>
-          <button
-            onClick={() => scrollToSection('crediulep')}
+          <a
+            href="https://groupulep.github.io/crediulep/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-xs font-bold text-white hover:text-emerald-200 transition-colors cursor-pointer"
           >
             CrediULEP
-          </button>
-          <button
-            onClick={() => scrollToSection('fundacion')}
+          </a>
+          <a
+            href="https://groupulep.github.io/fundacion-ulep/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-xs font-bold text-white hover:text-emerald-200 transition-colors cursor-pointer"
           >
             Fundación ULEP
-          </button>
+          </a>
         </div>
 
         {/* Mobile Toggle */}
@@ -90,18 +94,24 @@ export default function Navbar({ onJoinClick }: NavbarProps) {
           >
             GroupULEP (Grupo Administrativo)
           </button>
-          <button
-            onClick={() => scrollToSection('crediulep')}
+          <a
+            href="https://groupulep.github.io/crediulep/"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setIsMobileMenuOpen(false)}
             className="text-left font-bold text-white py-1 hover:text-emerald-200"
           >
             CrediULEP (Créditos Accesibles)
-          </button>
-          <button
-            onClick={() => scrollToSection('fundacion')}
+          </a>
+          <a
+            href="https://groupulep.github.io/fundacion-ulep/"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setIsMobileMenuOpen(false)}
             className="text-left font-bold text-white py-1 hover:text-emerald-200"
           >
             Fundación ULEP (Educación)
-          </button>
+          </a>
           <button
             onClick={() => scrollToSection('solicitud')}
             className="text-left font-bold text-white py-1 hover:text-emerald-200"
