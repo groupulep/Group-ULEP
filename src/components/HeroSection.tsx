@@ -72,7 +72,7 @@ export default function HeroSection({ onCtaClick }: HeroSectionProps) {
           transition={{ duration: 0.7, delay: 0.2 }}
           className="text-base sm:text-lg md:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed"
         >
-          Un ecosistema integral respaldado por la sólida gestión de <strong className="text-slate-900 font-bold">GroupULEP</strong>, con créditos flexibles al <strong className="text-[#0ca609] font-extrabold">1.5% mensual</strong> a través de <strong className="text-slate-900 font-bold">CrediULEP</strong> y formación para el empleo directo mediante la <strong className="text-slate-900 font-bold">Fundación ULEP</strong>.
+          Un ecosistema integral respaldado por la sólida gestión de <strong className="text-slate-900 font-bold">GroupULEP</strong>, con créditos flexibles al <strong className="text-[#0ca609] font-extrabold">1.5% E.A</strong> a través de <strong className="text-slate-900 font-bold">CrediULEP</strong> y formación para el empleo directo mediante la <strong className="text-slate-900 font-bold">Fundación ULEP</strong>.
         </motion.p>
 
         {/* Corporate Metrics Live Dashboard Ticker */}
@@ -92,9 +92,9 @@ export default function HeroSection({ onCtaClick }: HeroSectionProps) {
 
           <div className="p-3 text-center border-r border-emerald-500/50 last:border-r-0">
             <div className="flex items-center justify-center gap-1 text-white font-black text-xl md:text-2xl font-mono">
-              <span className="text-amber-300">1.5%</span>
+              <span className="text-amber-300">1.5% E.A</span>
             </div>
-            <span className="text-[10px] text-emerald-100 font-semibold uppercase tracking-wider block">Tasa Fija Mensual</span>
+            <span className="text-[10px] text-emerald-100 font-semibold uppercase tracking-wider block">Tasa Fija E.A</span>
           </div>
 
           <div className="p-3 text-center border-r border-emerald-500/50 last:border-r-0">
@@ -190,14 +190,14 @@ export default function HeroSection({ onCtaClick }: HeroSectionProps) {
                   <CreditCard className="w-6 h-6" />
                 </div>
                 <span className="text-[10px] font-extrabold text-slate-900 bg-amber-300 px-3 py-1 rounded-full border border-amber-200 uppercase tracking-wider shadow-sm">
-                  Tasa 1.5% Mes
+                  Tasa 1.5% E.A
                 </span>
               </div>
               <h3 className="text-xl font-black text-white font-display">
                 CrediULEP
               </h3>
               <p className="text-xs text-emerald-100 leading-relaxed font-normal">
-                Líneas de crédito incluyentes de hasta $15M con tasa fija del 1.5% mes, pre-aprobación express y desembolso digital por PSE, Nequi o Daviplata.
+                Líneas de crédito incluyentes de hasta $15M con tasa fija del 1.5% E.A, pre-aprobación express y desembolso digital por PSE, Nequi o Daviplata.
               </p>
             </div>
             <div className="pt-3 border-t border-white/20 flex items-center justify-between text-xs font-bold text-emerald-100 group-hover:text-white transition-colors">

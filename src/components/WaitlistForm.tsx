@@ -148,7 +148,7 @@ export default function WaitlistForm({ initialLoanAmount }: WaitlistFormProps) {
                       <span className="text-[10px] font-bold text-emerald-700 uppercase tracking-widest bg-emerald-100 px-3 py-1 rounded-full inline-block">
                         Solicitud de Crédito Express — CrediULEP
                       </span>
-                      <h4 className="text-2xl font-extrabold text-[#191919] font-display">Calcula tu crédito con tasa fija 1.5%</h4>
+                      <h4 className="text-2xl font-extrabold text-[#191919] font-display">Calcula tu crédito con tasa fija 1.5% E.A</h4>
                     </div>
 
                     <div className="space-y-4">
@@ -214,7 +214,7 @@ export default function WaitlistForm({ initialLoanAmount }: WaitlistFormProps) {
                       <div className="bg-[#edf8ed] p-4 rounded-2xl border border-[#c3ecc2] flex justify-between items-center gap-4">
                         <div>
                           <span className="text-[10px] text-[#0ca609] font-bold uppercase tracking-wider block">
-                            Total Estimado a Pagar (Interés 1.5% mes)
+                            Total Estimado a Pagar (Interés 1.5% E.A)
                           </span>
                           <span className="text-lg font-black text-[#191919] font-mono block">
                             {formatCurrency(totalToPay)}

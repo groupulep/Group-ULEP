@@ -34,7 +34,7 @@ export default function CrediUlepSection({ onCtaClick }: CrediUlepSectionProps) 
     },
     {
       icon: Percent,
-      title: 'Tasa Fija Garantizada (1.5% Mes)',
+      title: 'Tasa Fija Garantizada (1.5% E.A)',
       description: 'Transparencia absoluta. Sin cambios inesperados en las cuotas ni letras pequeñas.',
     },
     {
@@ -122,7 +122,7 @@ export default function CrediUlepSection({ onCtaClick }: CrediUlepSectionProps) 
               <div className="grid grid-cols-2 gap-4 text-xs">
                 <div className="bg-white/15 border border-white/30 p-4 rounded-2xl space-y-1">
                   <span className="text-[10px] font-extrabold text-amber-300 uppercase tracking-widest block">CrediULEP</span>
-                  <span className="text-2xl font-black text-white font-mono block">1.5% <span className="text-xs font-normal text-emerald-100">/ mes</span></span>
+                  <span className="text-2xl font-black text-white font-mono block">1.5% E.A</span>
                   <div className="flex items-center gap-1 text-[11px] text-emerald-100 pt-1">
                     <Check className="w-3.5 h-3.5 text-amber-300" />
                     <span>Sin cobros ocultos ni seguros</span>
@@ -174,26 +174,38 @@ export default function CrediUlepSection({ onCtaClick }: CrediUlepSectionProps) 
           >
             <div className="flex items-center justify-between border-b border-slate-100 pb-4">
               <div className="flex items-center gap-2.5">
-                <div className="w-10 h-10 rounded-2xl bg-[#e6f7e6] text-[#0ca609] flex items-center justify-center">
+                <motion.div
+                  whileHover={{ rotate: 15, scale: 1.1 }}
+                  className="w-10 h-10 rounded-2xl bg-[#e6f7e6] text-[#0ca609] flex items-center justify-center"
+                >
                   <Calculator className="w-5 h-5" />
-                </div>
+                </motion.div>
                 <div>
                   <span className="text-[10px] font-bold text-[#0ca609] uppercase tracking-wider block">Simulador CrediULEP</span>
                   <h3 className="text-base font-extrabold text-[#191919] font-display">Calcula tu Crédito</h3>
                 </div>
               </div>
-              <span className="text-[10px] font-extrabold text-emerald-700 bg-emerald-100 border border-emerald-300 px-2.5 py-1 rounded-full">
-                Tasa 1.5% Mes
-              </span>
+              <motion.span
+                animate={{ scale: [1, 1.05, 1] }}
+                transition={{ duration: 2, repeat: Infinity }}
+                className="text-[10px] font-extrabold text-emerald-700 bg-emerald-100 border border-emerald-300 px-2.5 py-1 rounded-full shadow-sm"
+              >
+                Tasa 1.5% E.A
+              </motion.span>
             </div>
 
             {/* Amount Slider */}
             <div className="space-y-2">
               <div className="flex justify-between items-center text-xs font-bold">
                 <span className="text-slate-600">Monto del Crédito</span>
-                <span className="text-[#0ca609] font-mono text-base bg-[#e6f7e6] px-3 py-1 rounded-xl">
+                <motion.span
+                  key={simAmount}
+                  initial={{ scale: 1.12 }}
+                  animate={{ scale: 1 }}
+                  className="text-[#0ca609] font-mono text-base bg-[#e6f7e6] px-3 py-1 rounded-xl shadow-inner"
+                >
                   {formatCurrency(simAmount)}
-                </span>
+                </motion.span>
               </div>
               <input
                 type="range"
@@ -216,36 +228,48 @@ export default function CrediUlepSection({ onCtaClick }: CrediUlepSectionProps) 
               <label className="text-xs font-bold text-slate-500 uppercase tracking-wider block">Plazo de Devolución</label>
               <div className="grid grid-cols-5 gap-1.5">
                 {[5, 10, 15, 20, 30].map((d) => (
-                  <button
+                  <motion.button
                     key={d}
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
                     onClick={() => setSimDays(d)}
-                    className={`py-2 text-xs font-bold rounded-xl border transition-all cursor-pointer text-center ${
+                    className={`py-2 text-xs font-bold rounded-xl border transition-colors cursor-pointer text-center ${
                       simDays === d
                         ? 'bg-[#0ca609] border-[#0ca609] text-white shadow-sm'
                         : 'bg-slate-50 border-slate-200 text-slate-700 hover:border-[#0ca609]/40'
                     }`}
                   >
                     {d === 30 ? '1 Mes' : `${d}d`}
-                  </button>
+                  </motion.button>
                 ))}
               </div>
             </div>
 
             {/* Calculation summary */}
-            <div className="bg-[#edf8ed] p-4 rounded-2xl border border-[#c3ecc2] space-y-2">
+            <motion.div
+              layout
+              className="bg-[#edf8ed] p-4 rounded-2xl border border-[#c3ecc2] space-y-2"
+            >
               <div className="flex justify-between text-xs text-slate-600">
                 <span>Monto Solicitado:</span>
                 <span className="font-bold text-slate-900">{formatCurrency(simAmount)}</span>
               </div>
               <div className="flex justify-between text-xs text-slate-600">
-                <span>Interés Fijo (1.5%):</span>
+                <span>Interés Fijo (1.5% E.A):</span>
                 <span className="font-bold text-[#0ca609]">{formatCurrency(interest)}</span>
               </div>
               <div className="pt-2 border-t border-[#0ca609]/15 flex justify-between items-center">
                 <span className="text-xs font-bold text-slate-900">Total Estimado a Pagar:</span>
-                <span className="text-lg font-black text-[#0ca609] font-mono">{formatCurrency(totalPayable)}</span>
+                <motion.span
+                  key={totalPayable}
+                  initial={{ opacity: 0.7, y: -2 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="text-lg font-black text-[#0ca609] font-mono"
+                >
+                  {formatCurrency(totalPayable)}
+                </motion.span>
               </div>
-            </div>
+            </motion.div>
 
             <motion.button
               whileHover={{ scale: 1.02 }}

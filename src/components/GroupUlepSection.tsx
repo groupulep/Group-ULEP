@@ -89,37 +89,31 @@ export default function GroupUlepSection({ onCtaClick }: GroupUlepSectionProps) 
             </div>
 
             {/* Entity Switcher Tabs */}
-            <div className="flex bg-slate-100 p-1.5 rounded-2xl border border-slate-200">
-              <button
-                onClick={() => setActiveTab('holding')}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                  activeTab === 'holding'
-                    ? 'bg-[#0ca609] text-white shadow-md'
-                    : 'text-slate-700 hover:text-[#0ca609]'
-                }`}
-              >
-                GroupULEP (Matriz)
-              </button>
-              <button
-                onClick={() => setActiveTab('credito')}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                  activeTab === 'credito'
-                    ? 'bg-[#0ca609] text-white shadow-md'
-                    : 'text-slate-700 hover:text-[#0ca609]'
-                }`}
-              >
-                CrediULEP (Fintech)
-              </button>
-              <button
-                onClick={() => setActiveTab('fundacion')}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                  activeTab === 'fundacion'
-                    ? 'bg-[#0ca609] text-white shadow-md'
-                    : 'text-slate-700 hover:text-[#0ca609]'
-                }`}
-              >
-                Fundación (Educación)
-              </button>
+            <div className="flex bg-slate-100 p-1.5 rounded-2xl border border-slate-200 relative">
+              {[
+                { id: 'holding', label: 'GroupULEP (Matriz)' },
+                { id: 'credito', label: 'CrediULEP (Fintech)' },
+                { id: 'fundacion', label: 'Fundación (Educación)' },
+              ].map((tab) => (
+                <button
+                  key={tab.id}
+                  onClick={() => setActiveTab(tab.id as 'holding' | 'credito' | 'fundacion')}
+                  className={`relative px-4 py-2 rounded-xl text-xs font-bold transition-colors cursor-pointer z-10 ${
+                    activeTab === tab.id
+                      ? 'text-white'
+                      : 'text-slate-700 hover:text-[#0ca609]'
+                  }`}
+                >
+                  {activeTab === tab.id && (
+                    <motion.div
+                      layoutId="activeTabPill"
+                      className="absolute inset-0 bg-[#0ca609] rounded-xl shadow-md -z-10"
+                      transition={{ type: 'spring', stiffness: 400, damping: 30 }}
+                    />
+                  )}
+                  {tab.label}
+                </button>
+              ))}
             </div>
           </div>
 
@@ -184,7 +178,7 @@ export default function GroupUlepSection({ onCtaClick }: GroupUlepSectionProps) 
 
                   <div className="bg-emerald-50/80 border border-emerald-200 p-6 rounded-3xl space-y-3">
                     <span className="text-[10px] font-extrabold uppercase bg-[#0ca609] text-white px-2.5 py-1 rounded-full">Transparencia</span>
-                    <h4 className="text-lg font-bold text-slate-900">Tasa Fija 1.5% Mes</h4>
+                    <h4 className="text-lg font-bold text-slate-900">Tasa Fija 1.5% E.A</h4>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       Cuotas fijas garantizadas sin cobros ocultos ni costos adicionales inesperados.
                     </p>
