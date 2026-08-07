@@ -1,6 +1,6 @@
 {
-  "short_name": "CrediULEP",
-  "name": "CrediULEP - Pre-Aprobación Express",
+  "short_name": "GroupULEP",
+  "name": "GroupULEP - Grupo Empresarial",
   "icons": [
     {
       "src": "/logo.svg",
@@ -9,7 +9,7 @@
     }
   ],
   "start_url": "/",
-  "background_color": "#820AD1",
-  "theme_color": "#820AD1",
+  "background_color": "#0ca609",
+  "theme_color": "#0ca609",
   "display": "standalone"
 }
