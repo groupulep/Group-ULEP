@@ -22,11 +22,11 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0ca609] text-white font-sans selection:bg-white selection:text-[#0ca609] scroll-smooth antialiased relative overflow-hidden">
+    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans selection:bg-[#0ca609] selection:text-white scroll-smooth antialiased relative overflow-hidden">
       {/* Background Ambient Blurs for Canvas */}
-      <div className="absolute top-[-100px] right-[-100px] w-[600px] h-[600px] bg-white/10 rounded-full filter blur-[140px] pointer-events-none -z-10" />
-      <div className="absolute top-[30%] left-[-150px] w-[500px] h-[500px] bg-emerald-300/20 rounded-full filter blur-[130px] pointer-events-none -z-10" />
-      <div className="absolute bottom-[20%] right-[-100px] w-[500px] h-[500px] bg-white/10 rounded-full filter blur-[140px] pointer-events-none -z-10" />
+      <div className="absolute top-[-100px] right-[-100px] w-[600px] h-[600px] bg-[#0ca609]/10 rounded-full filter blur-[140px] pointer-events-none -z-10" />
+      <div className="absolute top-[30%] left-[-150px] w-[500px] h-[500px] bg-emerald-400/15 rounded-full filter blur-[130px] pointer-events-none -z-10" />
+      <div className="absolute bottom-[20%] right-[-100px] w-[500px] h-[500px] bg-[#0ca609]/10 rounded-full filter blur-[140px] pointer-events-none -z-10" />
 
       {/* Main Navbar */}
       <Navbar onJoinClick={() => handleScrollToForm()} />

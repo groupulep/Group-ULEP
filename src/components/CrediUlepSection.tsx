@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
+import fintechCreditMobile from '../assets/images/fintech_credit_mobile_1786060728314.jpg';
 import { CreditCard, Zap, Percent, Smartphone, ShieldCheck, Check, ArrowRight, Calculator, Scale, X } from 'lucide-react';
 
 interface CrediUlepSectionProps {
@@ -59,16 +60,16 @@ export default function CrediUlepSection({ onCtaClick }: CrediUlepSectionProps) 
           transition={{ duration: 0.6 }}
           className="text-center space-y-4 max-w-3xl mx-auto mb-16"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-xs font-bold tracking-wider uppercase shadow-sm">
-            <CreditCard className="w-4 h-4 text-emerald-300" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-100 border border-emerald-300 text-[#0ca609] text-xs font-bold tracking-wider uppercase shadow-sm">
+            <CreditCard className="w-4 h-4 text-[#0ca609]" />
             <span>Fintech de Crédito Accesible</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-white tracking-tight leading-tight">
-            CrediULEP: <span className="bg-white text-[#0ca609] px-3 py-1 rounded-2xl inline-block">Créditos Accesibles para Todos</span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold text-slate-900 tracking-tight leading-tight">
+            CrediULEP: <span className="bg-[#0ca609] text-white px-3 py-1 rounded-2xl inline-block shadow-lg">Créditos Accesibles para Todos</span>
           </h2>
 
-          <p className="text-base md:text-lg text-emerald-100/90 leading-relaxed">
+          <p className="text-base md:text-lg text-slate-600 leading-relaxed">
             Eliminamos las barreras del sistema financiero tradicional. Ofrecemos financiación justa, rápida y transparente para matriculas de estudio, proyectos personales y necesidades inmediatas.
           </p>
         </motion.div>
@@ -87,15 +88,15 @@ export default function CrediUlepSection({ onCtaClick }: CrediUlepSectionProps) 
                     viewport={{ once: true }}
                     transition={{ duration: 0.5, delay: idx * 0.1 }}
                     whileHover={{ y: -4 }}
-                    className="bg-white/10 backdrop-blur-xl border border-white/20 p-6 rounded-[28px] hover:border-emerald-400/50 transition-all space-y-3 shadow-lg"
+                    className="bg-white border border-slate-200 p-6 rounded-[28px] hover:border-[#0ca609] transition-all space-y-3 shadow-md hover:shadow-lg"
                   >
-                    <div className="w-12 h-12 rounded-2xl bg-white text-[#0ca609] flex items-center justify-center shadow-md">
+                    <div className="w-12 h-12 rounded-2xl bg-[#0ca609] text-white flex items-center justify-center shadow-md">
                       <Icon className="w-6 h-6" />
                     </div>
-                    <h3 className="text-lg font-bold text-white font-display">
+                    <h3 className="text-lg font-bold text-slate-900 font-display">
                       {feat.title}
                     </h3>
-                    <p className="text-xs text-emerald-100/80 leading-relaxed">
+                    <p className="text-xs text-slate-600 leading-relaxed">
                       {feat.description}
                     </p>
                   </motion.div>
@@ -109,33 +110,56 @@ export default function CrediUlepSection({ onCtaClick }: CrediUlepSectionProps) 
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="bg-white/10 backdrop-blur-xl border border-white/20 p-6 rounded-[28px] text-white space-y-4 shadow-lg"
+              className="bg-[#0ca609] text-white border border-emerald-500 p-6 rounded-[28px] space-y-4 shadow-xl"
             >
-              <div className="flex items-center gap-3 border-b border-white/15 pb-3">
-                <Scale className="w-5 h-5 text-emerald-300" />
-                <h4 className="text-sm font-bold font-display uppercase tracking-wider">
+              <div className="flex items-center gap-3 border-b border-white/20 pb-3">
+                <Scale className="w-5 h-5 text-amber-300" />
+                <h4 className="text-sm font-bold font-display uppercase tracking-wider text-white">
                   Comparativo Corporativo de Tasa de Interés
                 </h4>
               </div>
 
               <div className="grid grid-cols-2 gap-4 text-xs">
-                <div className="bg-emerald-500/20 border border-emerald-300/40 p-4 rounded-2xl space-y-1">
-                  <span className="text-[10px] font-bold text-emerald-200 uppercase tracking-widest block">CrediULEP</span>
-                  <span className="text-2xl font-black text-white font-mono block">1.5% <span className="text-xs font-normal text-emerald-200">/ mes</span></span>
-                  <div className="flex items-center gap-1 text-[11px] text-emerald-200 pt-1">
-                    <Check className="w-3.5 h-3.5 text-emerald-300" />
+                <div className="bg-white/15 border border-white/30 p-4 rounded-2xl space-y-1">
+                  <span className="text-[10px] font-extrabold text-amber-300 uppercase tracking-widest block">CrediULEP</span>
+                  <span className="text-2xl font-black text-white font-mono block">1.5% <span className="text-xs font-normal text-emerald-100">/ mes</span></span>
+                  <div className="flex items-center gap-1 text-[11px] text-emerald-100 pt-1">
+                    <Check className="w-3.5 h-3.5 text-amber-300" />
                     <span>Sin cobros ocultos ni seguros</span>
                   </div>
                 </div>
 
-                <div className="bg-white/5 border border-white/10 p-4 rounded-2xl space-y-1 opacity-80">
-                  <span className="text-[10px] font-bold text-slate-300 uppercase tracking-widest block">Tarjetas / Banca Tradicional</span>
-                  <span className="text-2xl font-black text-slate-300 font-mono block">2.8%+ <span className="text-xs font-normal">/ mes</span></span>
-                  <div className="flex items-center gap-1 text-[11px] text-slate-400 pt-1">
-                    <X className="w-3.5 h-3.5 text-rose-400" />
+                <div className="bg-black/20 border border-white/10 p-4 rounded-2xl space-y-1 opacity-90">
+                  <span className="text-[10px] font-bold text-emerald-200 uppercase tracking-widest block">Tarjetas / Banca Tradicional</span>
+                  <span className="text-2xl font-black text-emerald-100 font-mono block">2.8%+ <span className="text-xs font-normal text-emerald-200">/ mes</span></span>
+                  <div className="flex items-center gap-1 text-[11px] text-emerald-200 pt-1">
+                    <X className="w-3.5 h-3.5 text-rose-300" />
                     <span>Cuota de manejo y trámites</span>
                   </div>
                 </div>
+              </div>
+            </motion.div>
+
+            {/* Fintech Digital App Image Card */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="relative rounded-[28px] overflow-hidden border border-slate-200 shadow-xl group"
+            >
+              <img
+                src={fintechCreditMobile}
+                alt="Plataforma Digital CrediULEP"
+                referrerPolicy="no-referrer"
+                className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-5">
+                <span className="text-[10px] font-extrabold uppercase tracking-widest text-emerald-300 bg-emerald-500/30 px-2.5 py-0.5 rounded-full border border-emerald-300/40 w-fit mb-1">
+                  Experiencia Digital
+                </span>
+                <h4 className="text-sm font-bold text-white">Solicitud y desembolso 100% en línea</h4>
+                <p className="text-[11px] text-emerald-100/80">Recibe fondos directamente en tu cuenta PSE, Nequi o Daviplata.</p>
               </div>
             </motion.div>
           </div>
