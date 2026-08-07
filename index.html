@@ -6,6 +6,30 @@
     <link rel="apple-touch-icon" href="/logo.svg" />
     <link rel="manifest" href="/manifest.json" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>GroupULEP | Grupo Empresarial, Innovación Financiera y Educación</title>
+    <meta name="title" content="GroupULEP | Grupo Empresarial, Innovación Financiera y Educación" />
+    <meta name="description" content="Portal oficial de GroupULEP, grupo empresarial diversificado que impulsa el crecimiento económico y desarrollo social a través de CrediULEP (servicios financieros) y la Fundación ULEP (educación)." />
+    <meta name="keywords" content="GroupULEP, Grupo Empresarial GroupULEP, Grupo ULEP, holding empresarial, CrediULEP, Fundación ULEP, conglomerado empresarial, innovación financiera, desarrollo social Colombia" />
+    <meta name="author" content="GroupULEP" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="GroupULEP - Grupo Empresarial" />
+    <meta property="og:title" content="GroupULEP | Grupo Empresarial, Innovación Financiera y Educación" />
+    <meta property="og:description" content="Portal oficial de GroupULEP, grupo empresarial multisectorial respaldando proyectos de impacto con CrediULEP y la Fundación ULEP." />
+    <meta property="og:image" content="/logo.svg" />
+    <meta property="og:locale" content="es_CO" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="GroupULEP | Grupo Empresarial" />
+    <meta name="twitter:description" content="Grupo empresarial diversificado respaldando soluciones financieras incluyentes y programas de desarrollo social." />
+    <meta name="twitter:image" content="/logo.svg" />
+
     <!-- Theme color for mobile browser search/address bar (Chrome, Safari, PWA) -->
     <meta name="theme-color" content="#0ca609" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0ca609" />
@@ -14,7 +38,58 @@
     <meta name="msapplication-navbutton-color" content="#0ca609" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="#0ca609" />
-    <title>GroupULEP - Grupo Empresarial</title>
+
+    <!-- Google Search Console / Schema.org Structured Data (Corporation) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Corporation",
+          "@id": "https://groupulep.com/#organization",
+          "name": "GroupULEP",
+          "legalName": "GroupULEP S.A.S.",
+          "alternateName": ["Grupo Empresarial GroupULEP", "Grupo ULEP"],
+          "url": "https://groupulep.com",
+          "logo": "https://groupulep.com/logo.svg",
+          "image": "https://groupulep.com/logo.svg",
+          "description": "GroupULEP es un grupo empresarial multisectorial que lidera e impulsa proyectos de impacto financiero, innovación tecnológica y desarrollo social a través de sus filiales CrediULEP y la Fundación ULEP.",
+          "knowsAbout": [
+            "Grupo Empresarial",
+            "Servicios Financieros",
+            "Fintech",
+            "Educación y Desarrollo Social",
+            "Inclusión Financiera"
+          ],
+          "subOrganization": [
+            {
+              "@type": "FinancialService",
+              "name": "CrediULEP",
+              "description": "Unidad de negocios de créditos e inclusión financiera de GroupULEP.",
+              "url": "https://groupulep.github.io/crediulep/"
+            },
+            {
+              "@type": "EducationalOrganization",
+              "name": "Fundación ULEP",
+              "description": "Organización social y educativa sin ánimo de lucro respaldada por GroupULEP.",
+              "url": "https://groupulep.github.io/fundacion-ulep/"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://groupulep.com/#website",
+          "url": "https://groupulep.com",
+          "name": "GroupULEP - Sitio Oficial del Grupo Empresarial",
+          "description": "Portal corporativo del grupo empresarial GroupULEP.",
+          "publisher": {
+            "@id": "https://groupulep.com/#organization"
+          },
+          "inLanguage": "es-CO"
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>

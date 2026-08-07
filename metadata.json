@@ -1,6 +1,6 @@
 {
   "name": "Group ULEP WEB 001",
-  "description": "Una fintech innovadora de préstamos y servicios financieros en convenio exclusivo con la Fundación ULEP, ofreciendo tasas preferenciales, simuladores interactivos de crédito y una experiencia digital premium para la comunidad.",
+  "description": "Sitio web oficial de GroupULEP, grupo empresarial diversificado que impulsa el desarrollo social y económico a través de soluciones financieras (CrediULEP) e iniciativas educativas (Fundación ULEP).",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
