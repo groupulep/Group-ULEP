@@ -45,20 +45,11 @@ export default function Navbar({ onJoinClick }: NavbarProps) {
           whileHover={{ scale: 1.03 }}
           whileTap={{ scale: 0.97 }}
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="flex items-center gap-3 group text-left cursor-pointer"
+          className="group text-left cursor-pointer"
         >
-          <div className="w-10 h-10 rounded-xl bg-white border border-slate-200/80 shadow-xs p-1 flex items-center justify-center group-hover:border-[#0ca609]/40 transition-colors">
-            <img src="/logo.svg" alt="(GRUPO ULEP)" className="w-full h-full object-contain group-hover:rotate-45 transition-transform duration-500" />
-          </div>
-          <div>
-            <span className="font-display text-2xl font-black tracking-tight text-slate-900 leading-tight">
-              Group<span className="text-[#0ca609]">ULEP</span>
-            </span>
-            <span className="block text-[9px] text-[#0ca609] font-bold tracking-widest uppercase flex items-center gap-1">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#0ca609] animate-pulse" />
-              GRUPO EMPRESARIAL
-            </span>
-          </div>
+          <span className="font-display text-2xl font-black tracking-tight text-slate-900 leading-tight">
+            Group<span className="text-[#0ca609]">ULEP</span>
+          </span>
         </motion.button>
 
         {/* Desktop Links */}
