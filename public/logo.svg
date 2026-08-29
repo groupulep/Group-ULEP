@@ -1,39 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
   <defs>
-    <linearGradient id="ulepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0ca609" />
-      <stop offset="100%" stop-color="#066d04" />
+    <!-- Vibrant GroupULEP Green Gradients matching 8.png -->
+    <linearGradient id="bladeGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#19c822" />
+      <stop offset="35%" stop-color="#0ca609" />
+      <stop offset="100%" stop-color="#078805" />
     </linearGradient>
-    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.2" />
-    </filter>
+
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.6" />
+      <stop offset="40%" stop-color="#10b981" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
+    </radialGradient>
   </defs>
 
-  <!-- Background Icon Container (Rounded Squircle) -->
-  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#ulepGrad)" />
+  <!-- 8-blade Pinwheel Symbol for GroupULEP / (GRUPO ULEP) -->
+  <g transform="translate(256, 256)">
+    <!-- Blade 0 (0° - Top) -->
+    <rect x="0" y="-220" width="95" height="220" fill="url(#bladeGrad)" rx="2" />
 
-  <!-- Inner Subtle Border Accent -->
-  <rect x="44" y="44" width="424" height="424" rx="100" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="4" />
+    <!-- Blade 1 (45° - Top-Right) -->
+    <rect x="0" y="-220" width="95" height="220" fill="url(#bladeGrad)" rx="2" transform="rotate(45)" />
 
-  <!-- GroupULEP Emblem: Modern stylized 'U' with growth dot -->
-  <g transform="translate(106, 110)">
-    <!-- Stylized 'U' Shield Structure -->
-    <path d="M 40 20
-             V 165
-             C 40 245 105 260 150 260
-             C 195 260 260 245 260 165
-             V 20
-             H 202
-             V 155
-             C 202 195 180 205 150 205
-             C 120 205 98 195 98 155
-             V 20
-             Z"
-          fill="#ffffff"
-          filter="url(#shadow)" />
+    <!-- Blade 2 (90° - Right) -->
+    <rect x="0" y="-220" width="95" height="220" fill="url(#bladeGrad)" rx="2" transform="rotate(90)" />
 
-    <!-- Pulsing Green Dot Symbolizing Innovation & Group Expansion -->
-    <circle cx="231" cy="20" r="26" fill="#ffffff" />
-    <circle cx="231" cy="20" r="18" fill="#0ca609" />
+    <!-- Blade 3 (135° - Bottom-Right) -->
+    <rect x="0" y="-220" width="95" height="220" fill="url(#bladeGrad)" rx="2" transform="rotate(135)" />
+
+    <!-- Blade 4 (180° - Bottom) -->
+    <rect x="0" y="-220" width="95" height="220" fill="url(#bladeGrad)" rx="2" transform="rotate(180)" />
+
+    <!-- Blade 5 (225° - Bottom-Left) -->
+    <rect x="0" y="-220" width="95" height="220" fill="url(#bladeGrad)" rx="2" transform="rotate(225)" />
+
+    <!-- Blade 6 (270° - Left) -->
+    <rect x="0" y="-220" width="95" height="220" fill="url(#bladeGrad)" rx="2" transform="rotate(270)" />
+
+    <!-- Blade 7 (315° - Top-Left) -->
+    <rect x="0" y="-220" width="95" height="220" fill="url(#bladeGrad)" rx="2" transform="rotate(315)" />
+
+    <!-- Center Blend Glow -->
+    <circle cx="0" cy="0" r="110" fill="url(#centerGlow)" pointer-events="none" />
   </g>
 </svg>

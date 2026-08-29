@@ -17,11 +17,16 @@ export default function Footer() {
           
           {/* Brand & Ecosystem Col - 5 Cols */}
           <div className="md:col-span-5 space-y-4">
-            <div>
-              <span className="font-display text-2xl font-black tracking-tight text-slate-900">
-                Group<span className="text-[#0ca609]">ULEP</span>
-              </span>
-              <span className="block text-[9px] text-[#0ca609] font-bold tracking-widest uppercase">GRUPO EMPRESARIAL & SOCIAL</span>
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-white border border-slate-200/80 p-1 flex items-center justify-center shadow-xs">
+                <img src="/logo.svg" alt="(GRUPO ULEP)" className="w-full h-full object-contain" />
+              </div>
+              <div>
+                <span className="font-display text-2xl font-black tracking-tight text-slate-900 leading-tight">
+                  Group<span className="text-[#0ca609]">ULEP</span>
+                </span>
+                <span className="block text-[9px] text-[#0ca609] font-bold tracking-widest uppercase">GRUPO EMPRESARIAL & SOCIAL</span>
+              </div>
             </div>
 
             <p className="text-xs text-slate-600 leading-relaxed max-w-sm">

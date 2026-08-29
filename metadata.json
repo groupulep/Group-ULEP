@@ -1,6 +1,6 @@
 {
-  "name": "Group ULEP WEB 001",
-  "description": "Sitio web oficial de GroupULEP, grupo empresarial diversificado que impulsa el desarrollo social y económico a través de soluciones financieras (CrediULEP) e iniciativas educativas (Fundación ULEP).",
+  "name": "(GRUPO ULEP)",
+  "description": "Sitio web oficial de (GRUPO ULEP), grupo empresarial diversificado que impulsa el desarrollo social y económico a través de soluciones financieras (CrediULEP) e iniciativas educativas (Fundación ULEP).",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
